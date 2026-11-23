@@ -1,6 +1,7 @@
 A projekt megvalósítása során használt AI modellek:
  - Microsoft Copilot
  - Claude
+ - Gemini
 
 Microsoft Copilot:
  - Cenzúrálási modell terén:
@@ -13,3 +14,6 @@ Microsoft Copilot:
 
 Claude:
  - ...
+
+Gemini:
+ - Általános információ kutatása a projektfez.
